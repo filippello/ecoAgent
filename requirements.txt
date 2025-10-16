@@ -1,0 +1,23 @@
+# Telegram Bot
+python-telegram-bot==20.7
+
+# LangChain & OpenAI
+langchain==0.1.0
+langchain-openai==0.0.2
+openai==1.7.2
+
+# Data handling
+pydantic==2.5.3
+python-dotenv==1.0.0
+
+# Utilities
+python-multipart==0.0.6
+aiohttp==3.9.1
+pillow==10.1.0
+
+# Logging
+structlog==24.1.0
+
+# Supabase Storage
+supabase==2.10.0
+websockets>=15.0.1
